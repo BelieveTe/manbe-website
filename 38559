@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ManBe Tech Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #0a1f44;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0a1f44;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .price {
+            font-weight: bold;
+            color: #0a1f44;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #0a1f44;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ManBe Tech Services</h1>
+    <p>Affordable Digital Solutions for Students & Small Businesses</p>
+    <a class="btn" href="https://wa.me/233592980691" target="_blank">Chat on WhatsApp</a>
+</header>
+
+<section>
+    <h2>About ManBe</h2>
+    <p>
+        ManBe provides professional CV formatting, graphic design, and simple business websites 
+        for students and small businesses. Fast delivery, affordable pricing, and quality service guaranteed.
+    </p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+
+        <div class="card">
+            <h3>CV Formatting</h3>
+            <p>Professional and ATS-friendly CV design.</p>
+            <p class="price">From GHS 30</p>
+        </div>
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Flyers, logos, and social media designs.</p>
+            <p class="price">From GHS 50</p>
+        </div>
+
+        <div class="card">
+            <h3>1-Page Websites</h3>
+            <p>Simple business websites with WhatsApp integration.</p>
+            <p class="price">From GHS 150</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose ManBe?</h2>
+    <ul>
+        <li>Fast Delivery</li>
+        <li>Student-Friendly Pricing</li>
+        <li>Professional Quality</li>
+        <li>Reliable Communication</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Contact: 059 298 0691</p>
+    <p>© 2026 ManBe Tech Services</p>
+</footer>
+
+</body>
+</html>
